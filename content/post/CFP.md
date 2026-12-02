@@ -54,6 +54,8 @@ You can submit your paper on HotCRP by clicking [here](https://digita27.hotcrp.c
 **Important**: each accepted paper requires a full PerCom registration and at least one author attending the workshop to present it (no registration is available for workshops only).
  <span class="red">Papers without a valid full registration or that are not presented in-person will be excluded from the proceedings.</span>
 
+Registrations close on January 24th, 2027. Please refer to the official PerCom [registration instructions](https://percom.org/registration-instructions/)
+
 ### Paper format
 
 * Workshop papers are to be no more than 6 pages (overall, i.e. including references). A maximum of 1 additional page may be purchased.

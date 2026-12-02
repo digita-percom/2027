@@ -13,6 +13,7 @@ URL: "/dates"
 # Dates
 * Paper submission deadline: ~~November 17, 2026~~ <span class="red">November 30, 2026</span>
 * Notification deadline: January 08, 2027
+* Registration deadline for authors: January 24th, 2027
 * Camera Ready Deadline:  February 2nd, 2027
 * Workshop:  <span class="red">**TBA**</span>
 
